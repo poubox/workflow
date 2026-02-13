@@ -1,0 +1,1172 @@
+
+app:
+
+  description: ''
+
+  icon: 🤖
+
+  icon_background: '#FFEAD5'
+
+  mode: workflow
+
+  name: excel+report
+
+  use_icon_as_answer_icon: false
+
+dependencies:
+
+- current_identifier: null
+
+  type: package
+
+  value:
+
+    plugin_unique_identifier: langgenius/openai_api_compatible:0.0.26@a4c35df233e3d13d8a4f985d404fc56c379fd6483f405b45ac04928f3d44cb06
+
+    version: null
+
+kind: app
+
+version: 0.5.0
+
+workflow:
+
+  conversation_variables: []
+
+  environment_variables: []
+
+  features:
+
+    file_upload:
+
+      allowed_file_extensions:
+
+      - .JPG
+
+      - .JPEG
+
+      - .PNG
+
+      - .GIF
+
+      - .WEBP
+
+      - .SVG
+
+      allowed_file_types:
+
+      - image
+
+      allowed_file_upload_methods:
+
+      - local_file
+
+      - remote_url
+
+      enabled: false
+
+      fileUploadConfig:
+
+        audio_file_size_limit: 50
+
+        batch_count_limit: 5
+
+        file_size_limit: 50
+
+        image_file_size_limit: 10
+
+        video_file_size_limit: 100
+
+        workflow_file_upload_limit: 10
+
+      image:
+
+        enabled: false
+
+        number_limits: 3
+
+        transfer_methods:
+
+        - local_file
+
+        - remote_url
+
+      number_limits: 3
+
+    opening_statement: ''
+
+    retriever_resource:
+
+      enabled: true
+
+    sensitive_word_avoidance:
+
+      enabled: false
+
+    speech_to_text:
+
+      enabled: false
+
+    suggested_questions: []
+
+    suggested_questions_after_answer:
+
+      enabled: false
+
+    text_to_speech:
+
+      enabled: false
+
+      language: ''
+
+      voice: ''
+
+  graph:
+
+    edges:
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: code
+
+        targetType: http-request
+
+      id: 1770627879686-source-1770627885627-target
+
+      source: '1770627879686'
+
+      sourceHandle: source
+
+      target: '1770627885627'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: start
+
+        targetType: llm
+
+      id: 1770627770124-source-1770627952013-target
+
+      source: '1770627770124'
+
+      sourceHandle: source
+
+      target: '1770627952013'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: llm
+
+        targetType: code
+
+      id: 1770627952013-source-1770627879686-target
+
+      source: '1770627952013'
+
+      sourceHandle: source
+
+      target: '1770627879686'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: http-request
+
+        targetType: llm
+
+      id: 1770627885627-source-1770639389534-target
+
+      source: '1770627885627'
+
+      sourceHandle: source
+
+      target: '1770639389534'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: llm
+
+        targetType: code
+
+      id: 1770639389534-source-1770642095906-target
+
+      source: '1770639389534'
+
+      sourceHandle: source
+
+      target: '1770642095906'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInIteration: false
+
+        isInLoop: false
+
+        sourceType: code
+
+        targetType: http-request
+
+      id: 1770642095906-source-1770642306676-target
+
+      source: '1770642095906'
+
+      sourceHandle: source
+
+      target: '1770642306676'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    - data:
+
+        isInLoop: false
+
+        sourceType: http-request
+
+        targetType: end
+
+      id: 1770642306676-source-1770639516221-target
+
+      source: '1770642306676'
+
+      sourceHandle: source
+
+      target: '1770639516221'
+
+      targetHandle: target
+
+      type: custom
+
+      zIndex: 0
+
+    nodes:
+
+    - data:
+
+        selected: false
+
+        title: 시작
+
+        type: start
+
+        variables:
+
+        - default: ''
+
+          hint: ''
+
+          label: dummy
+
+          max_length: 48
+
+          options: []
+
+          placeholder: ''
+
+          required: false
+
+          type: text-input
+
+          variable: dummy
+
+        - allowed_file_extensions: []
+
+          allowed_file_types:
+
+          - document
+
+          allowed_file_upload_methods:
+
+          - local_file
+
+          - remote_url
+
+          default: ''
+
+          hint: ''
+
+          label: file
+
+          max_length: 48
+
+          options: []
+
+          placeholder: ''
+
+          required: true
+
+          type: file
+
+          variable: file
+
+        - default: ''
+
+          hint: ''
+
+          label: command
+
+          max_length: 256
+
+          options: []
+
+          placeholder: ''
+
+          required: true
+
+          type: text-input
+
+          variable: command
+
+      height: 161
+
+      id: '1770627770124'
+
+      position:
+
+        x: 78.74074214445554
+
+        y: 282
+
+      positionAbsolute:
+
+        x: 78.74074214445554
+
+        y: 282
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        code: "import json\nimport re\n\ndef main(llm_output: str) -> dict:\n    #\
+
+          \ LLM 출력에서 JSON 부분 추출\n    text = llm_output.strip()\n    \n    # ```json\
+
+          \ ... ``` 블록이 있으면 추출\n    match = re.search(r'```(?:json)?\\s*([\\s\\S]*?)```',\
+
+          \ text)\n    if match:\n        text = match.group(1).strip()\n    \n  \
+
+          \  # { } 블록 추출\n    start = text.find('{')\n    end = text.rfind('}')\n\
+
+          \    if start != -1 and end != -1:\n        text = text[start:end + 1]\n\
+
+          \    \n    parsed = json.loads(text)\n    \n    return {\n        \"groupby\"\
+
+          : str(parsed.get(\"groupby\", \"\")),\n        \"value_column\": str(parsed.get(\"\
+
+          value_column\", \"\")),\n        \"agg\": str(parsed.get(\"agg\", \"sum\"\
+
+          )),\n        \"chart_type\": str(parsed.get(\"chart_type\", \"bar\")),\n\
+
+          \        \"top_n\": int(parsed.get(\"top_n\", 0)),\n        \"sort_desc\"\
+
+          : str(parsed.get(\"sort_desc\", True)).lower(),\n        \"decimals\": int(parsed.get(\"\
+
+          decimals\", 2)),\n        \"column_label\": str(parsed.get(\"column_label\"\
+
+          , \"\")),\n        \"show_totals\": str(parsed.get(\"show_totals\", False)).lower(),\n\
+
+          \        \"trendline_series\": str(parsed.get(\"trendline_series\", \"\"\
+
+          )),\n    }\n"
+
+        code_language: python3
+
+        outputs:
+
+          agg:
+
+            children: null
+
+            type: string
+
+          chart_type:
+
+            children: null
+
+            type: string
+
+          column_label:
+
+            children: null
+
+            type: string
+
+          decimals:
+
+            children: null
+
+            type: number
+
+          groupby:
+
+            children: null
+
+            type: string
+
+          show_totals:
+
+            children: null
+
+            type: string
+
+          sort_desc:
+
+            children: null
+
+            type: string
+
+          top_n:
+
+            children: null
+
+            type: number
+
+          trendline_series:
+
+            children: null
+
+            type: string
+
+          value_column:
+
+            children: null
+
+            type: string
+
+        selected: false
+
+        title: 코드
+
+        type: code
+
+        variables:
+
+        - value_selector:
+
+          - '1770627952013'
+
+          - text
+
+          value_type: string
+
+          variable: llm_output
+
+      height: 52
+
+      id: '1770627879686'
+
+      position:
+
+        x: 626.2592578555443
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 626.2592578555443
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        authorization:
+
+          config: null
+
+          type: no-auth
+
+        body:
+
+          data:
+
+          - file:
+
+            - '1770627770124'
+
+            - file
+
+            id: key-value-1136
+
+            key: file
+
+            type: file
+
+            value: ''
+
+          - id: key-value-1145
+
+            key: groupby
+
+            type: text
+
+            value: '{{#1770627879686.groupby#}}'
+
+          - id: key-value-1162
+
+            key: value_column
+
+            type: text
+
+            value: '{{#1770627879686.value_column#}}'
+
+          - id: key-value-1181
+
+            key: agg
+
+            type: text
+
+            value: '{{#1770627879686.agg#}}'
+
+          - id: key-value-1200
+
+            key: chart_type
+
+            type: text
+
+            value: '{{#1770627879686.chart_type#}}'
+
+          - id: key-value-1219
+
+            key: top_n
+
+            type: text
+
+            value: '{{#1770627879686.top_n#}}'
+
+          - id: key-value-1234
+
+            key: column_label
+
+            type: text
+
+            value: '{{#1770627879686.column_label#}}'
+
+          - id: key-value-1255
+
+            key: trendline_series
+
+            type: text
+
+            value: '{{#1770627879686.trendline_series#}}'
+
+          - id: key-value-1274
+
+            key: shoe_totals
+
+            type: text
+
+            value: '{{#1770627879686.show_totals#}}'
+
+          - id: key-value-1307
+
+            key: sort_desc
+
+            type: text
+
+            value: '{{#1770627879686.sort_desc#}}'
+
+          - id: key-value-1322
+
+            key: decimals
+
+            type: text
+
+            value: '{{#1770627879686.decimals#}}'
+
+          type: form-data
+
+        headers: ''
+
+        method: post
+
+        params: ''
+
+        retry_config:
+
+          max_retries: 3
+
+          retry_enabled: true
+
+          retry_interval: 100
+
+        selected: true
+
+        ssl_verify: true
+
+        timeout:
+
+          max_connect_timeout: 0
+
+          max_read_timeout: 0
+
+          max_write_timeout: 0
+
+        title: HTTP 요청
+
+        type: http-request
+
+        url: http://10.122.170.70:7202/excel/pipeline/analyze
+
+        variables: []
+
+      height: 138
+
+      id: '1770627885627'
+
+      position:
+
+        x: 894.9724198180468
+
+        y: 308.4674554690039
+
+      positionAbsolute:
+
+        x: 894.9724198180468
+
+        y: 308.4674554690039
+
+      selected: true
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        context:
+
+          enabled: true
+
+          variable_selector:
+
+          - '1770627770124'
+
+          - command
+
+        model:
+
+          completion_params:
+
+            temperature: 0.7
+
+          mode: chat
+
+          name: qwen3-next
+
+          provider: langgenius/openai_api_compatible/openai_api_compatible
+
+        prompt_template:
+
+        - id: 83e6ebe5-9fd9-48ad-9d92-562a674290de
+
+          role: system
+
+          text: "당신은 데이터 분석 명령을 파싱하는 도우미입니다.\n사용자의 자연어 명령을 아래 JSON 형식으로 변환하세요.\n\n\
+
+            출력 JSON 형식 (반드시 JSON만 출력):\n{\n  \"groupby\": \"그룹핑할 컬럼명\",\n  \"value_column\"\
+
+            : \"집계할 값 컬럼명\",\n  \"agg\": \"sum | mean | count | max | min | std |\
+
+            \ var | median\",\n  \"chart_type\": \"bar | line | pie\",\n  \"top_n\"\
+
+            : 0,\n  \"sort_desc\": true,\n  \"decimals\": 2,\n  \"column_label\":\
+
+            \ \"\",\n  \"show_totals\": false,\n  \"trendline_series\": \"\"\n}\n\n\
+
+            규칙:\n- agg 기본값: sum\n- chart_type 기본값: bar\n- top_n 0이면 전체 표시\n- column_label은\
+
+            \ 교차분석(크로스탭)이 필요할 때만 채움\n- show_totals는 \"합계 포함\" 요청 시 true\n- 명확하지 않은\
+
+            \ 값은 기본값 사용\n"
+
+        - id: 8b526a1e-261b-42c0-bba3-350e17167a5d
+
+          role: user
+
+          text: '{{#1770627770124.command#}}'
+
+        selected: false
+
+        title: LLM
+
+        type: llm
+
+        vision:
+
+          enabled: false
+
+      height: 88
+
+      id: '1770627952013'
+
+      position:
+
+        x: 352
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 352
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        context:
+
+          enabled: false
+
+          variable_selector: []
+
+        model:
+
+          completion_params:
+
+            temperature: 0.7
+
+          mode: chat
+
+          name: qwen3-next
+
+          provider: langgenius/openai_api_compatible/openai_api_compatible
+
+        prompt_template:
+
+        - id: ec823a87-5a02-43db-a8f0-824041724f90
+
+          role: system
+
+          text: '당신은 데이터 분석 전문가입니다.
+
+
+
+            제공된 피벗 분석 결과를 바탕으로 한국어 분석 보고서를 작성하세요.
+
+
+
+
+
+            보고서 형식:
+
+
+
+            # 분석 개요
+
+
+
+            (분석 대상과 방법 요약)
+
+
+
+
+
+            ## 주요 발견사항
+
+
+
+            - 핵심 인사이트 1
+
+
+
+            - 핵심 인사이트 2
+
+
+
+            - 핵심 인사이트 3
+
+
+
+
+
+            ## 상세 분석
+
+
+
+            (데이터 패턴, 특이사항, 그룹간 비교 등)
+
+
+
+
+
+            ## 결론 및 제언
+
+
+
+            (종합 의견과 액션 아이템)
+
+
+
+            '
+
+        - id: 6dc5bf7b-03ef-49e6-a41d-6c1a265153c6
+
+          role: user
+
+          text: '다음 데이터 분석 결과를 바탕으로 보고서를 작성해주세요.
+
+
+
+            {{#1770627885627.body#}}'
+
+        selected: false
+
+        title: LLM 2
+
+        type: llm
+
+        vision:
+
+          enabled: false
+
+      height: 88
+
+      id: '1770639389534'
+
+      position:
+
+        x: 1152.2669226341736
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 1152.2669226341736
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        outputs:
+
+        - value_selector:
+
+          - '1770642306676'
+
+          - files
+
+          value_type: array[file]
+
+          variable: files
+
+        selected: false
+
+        title: 출력
+
+        type: end
+
+      height: 88
+
+      id: '1770639516221'
+
+      position:
+
+        x: 2056.2669226341736
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 2056.2669226341736
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        code: "import json\n\ndef main(http_body: str, llm_text: str) -> dict:\n \
+
+          \   file_id = \"\"\n    \n    # http_body에서 file_id 추출\n    if isinstance(http_body,\
+
+          \ dict):\n        file_id = http_body.get(\"file_id\", \"\")\n    elif isinstance(http_body,\
+
+          \ str):\n        try:\n            parsed = json.loads(http_body)\n    \
+
+          \        file_id = parsed.get(\"file_id\", \"\")\n        except (json.JSONDecodeError,\
+
+          \ TypeError):\n            file_id = http_body\n\n    # LLM 텍스트에서 순수 텍스트\
+
+          \ 추출\n    report_text = llm_text\n    if isinstance(llm_text, str):\n  \
+
+          \      try:\n            parsed = json.loads(llm_text)\n            if isinstance(parsed,\
+
+          \ dict) and \"text\" in parsed:\n                report_text = parsed[\"\
+
+          text\"]\n        except (json.JSONDecodeError, TypeError):\n           \
+
+          \ pass\n\n    return {\n        \"file_id\": str(file_id),\n        \"report_text\"\
+
+          : str(report_text),\n    }\n"
+
+        code_language: python3
+
+        outputs:
+
+          file_id:
+
+            children: null
+
+            type: string
+
+          report_text:
+
+            children: null
+
+            type: string
+
+        selected: false
+
+        title: 코드 2
+
+        type: code
+
+        variables:
+
+        - value_selector:
+
+          - '1770639389534'
+
+          - text
+
+          value_type: string
+
+          variable: llm_text
+
+        - value_selector:
+
+          - '1770627885627'
+
+          - body
+
+          value_type: string
+
+          variable: http_body
+
+      height: 52
+
+      id: '1770642095906'
+
+      position:
+
+        x: 1454.2669226341736
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 1454.2669226341736
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    - data:
+
+        authorization:
+
+          config: null
+
+          type: no-auth
+
+        body:
+
+          data:
+
+          - id: key-value-2542
+
+            key: file_id
+
+            type: text
+
+            value: '{{#1770642095906.file_id#}}'
+
+          - id: key-value-2547
+
+            key: report_text
+
+            type: text
+
+            value: '{{#1770642095906.report_text#}}'
+
+          type: form-data
+
+        headers: ''
+
+        method: post
+
+        params: ''
+
+        retry_config:
+
+          max_retries: 3
+
+          retry_enabled: true
+
+          retry_interval: 100
+
+        selected: false
+
+        ssl_verify: true
+
+        timeout:
+
+          max_connect_timeout: 0
+
+          max_read_timeout: 0
+
+          max_write_timeout: 0
+
+        title: HTTP 요청 2
+
+        type: http-request
+
+        url: http://10.122.170.70:7202/excel/pipeline/report
+
+        variables: []
+
+      height: 138
+
+      id: '1770642306676'
+
+      position:
+
+        x: 1756.2669226341736
+
+        y: 303
+
+      positionAbsolute:
+
+        x: 1756.2669226341736
+
+        y: 303
+
+      selected: false
+
+      sourcePosition: right
+
+      targetPosition: left
+
+      type: custom
+
+      width: 242
+
+    viewport:
+
+      x: -158.0898513530292
+
+      y: 227.31329282097994
+
+      zoom: 0.7941185322744252
+
+  rag_pipeline_variables: []
