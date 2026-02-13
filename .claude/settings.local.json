@@ -8,7 +8,8 @@
       "Bash(cd:*)",
       "Bash(git -C \"C:/Users/gundo/OneDrive/바탕 화면/Shinhan/workflow\" status)",
       "Bash(git -C \"C:/Users/gundo/OneDrive/바탕 화면/Shinhan/workflow\" log --oneline -10)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitialize project configuration and settings\n\n- Add Claude output style configuration\n- Configure MCP servers \\(context7, .mcp.json\\)\n- Add statusline command reference\n- Initialize Excel report configuration\n- Add login documentation\n\nCo-Authored-By: Claude Haiku 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   },
   "enableAllProjectMcpServers": true,
